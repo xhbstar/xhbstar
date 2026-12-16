@@ -92,23 +92,23 @@
 
 ```mermaid
 flowchart LR
-    U["현장 · 브라우저"] --> W["Cloudflare Worker<br/>인증 · 기록 · 자산"]
-    W -->|"service binding"| F["FastAPI<br/>판정 · 계산 · 수집"]
-    F --> D[("SQLite WAL · FTS5")]
-    D -.->|"Litestream"| R[("객체 저장소 백업")]
-    F --> P["Playwright · 외부 API"]
+    U["현장 · 브라우저"] --> W["Cloudflare<br/>Worker<br/>인증 · 기록"]
+    W -->|"service binding"| F["FastAPI<br/>판정 · 계산"]
+    F --> D[("SQLite<br/>WAL · FTS5")]
+    D -.->|"Litestream"| R[("객체 저장소<br/>백업")]
+    F --> P["Playwright<br/>외부 사이트"]
 ```
 
 AI 프로젝트에서는 근거를 답변과 분리하지 않고 같은 파이프라인에 묶습니다.
 
 ```mermaid
 flowchart LR
-    P["약관 PDF"] --> S["조항 구조화<br/>원문 해시 · 버전"]
-    S --> I[("FTS5 조항 인덱스")]
-    Q["상담원 질문"] --> A["도구 호출 에이전트"]
+    P["약관 PDF"] --> S["조항 구조화<br/>해시 · 버전"]
+    S --> I[("FTS5<br/>조항 인덱스")]
+    Q["상담원 질문"] --> A["도구 호출<br/>에이전트"]
     I --> A
     A --> R["근거 인용<br/>없으면 폐기"]
-    R --> L[("감사 로그 · 비용")]
+    R --> L[("감사 로그<br/>비용 집계")]
 ```
 
 저장 계층은 프로젝트에 맞춰 SQLite(연속 백업) · PostgreSQL · D1 중에서 고릅니다.
