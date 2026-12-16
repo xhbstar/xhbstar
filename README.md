@@ -93,24 +93,24 @@
 대표 프로젝트는 도메인이 달라도 같은 뼈대를 씁니다. **판정·계산 로직을 외부 의존에서 떼어내 무상태로 만들고, 경계마다 계약을 고정하는 것**이 공통점입니다.
 
 ```mermaid
-flowchart TD
-    C["브라우저 · 현장 모바일"] --> W["Cloudflare Worker<br/>인증 게이트 · 호출 기록 · 정적 자산"]
-    W -->|"service binding (공개 주소 없음)"| F["FastAPI 컨테이너<br/>판정 · 계산 · 수집 오케스트레이션"]
-    F --> DB[("SQLite WAL + FTS5")]
-    DB -.->|Litestream| BK[("객체 저장소<br/>연속 백업 · 시점 복구")]
-    F --> X["Playwright · 외부 API<br/>사람이 하던 읽기 · 등록 · 수집"]
+flowchart LR
+    U["현장 · 브라우저"] --> W["Cloudflare Worker<br/>인증 · 기록 · 자산"]
+    W -->|"service binding"| F["FastAPI<br/>판정 · 계산 · 수집"]
+    F --> D[("SQLite WAL · FTS5")]
+    D -.->|"Litestream"| R[("객체 저장소 백업")]
+    F --> P["Playwright · 외부 API"]
 ```
 
 AI 프로젝트에서는 근거를 답변과 분리하지 않고 같은 파이프라인에 묶습니다.
 
 ```mermaid
 flowchart LR
-    P["약관 · 원문 PDF"] --> S["조항 단위 구조화<br/>원문 해시 · 파싱 버전"]
-    S --> I[("조항 인덱스 FTS5")]
-    Q["상담원 질문"] --> A["도구 호출 에이전트<br/>Claude · Gemini"]
+    P["약관 PDF"] --> S["조항 구조화<br/>원문 해시 · 버전"]
+    S --> I[("FTS5 조항 인덱스")]
+    Q["상담원 질문"] --> A["도구 호출 에이전트"]
     I --> A
-    A --> R["근거 인용<br/>근거 없으면 폐기"]
-    R --> L[("감사 로그 · 비용 집계")]
+    A --> R["근거 인용<br/>없으면 폐기"]
+    R --> L[("감사 로그 · 비용")]
 ```
 
 저장 계층은 프로젝트에 맞춰 SQLite(연속 백업) · PostgreSQL · D1 중에서 고릅니다.
