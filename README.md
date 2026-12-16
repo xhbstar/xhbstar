@@ -2,10 +2,8 @@
 
 # 한봉진 · Han Bongjin
 
-**서비스 구축 엔지니어** — Python · FastAPI · Cloudflare
-이커머스 자동화 · AI/AX · 공공 인프라 관제
-
-<sub>기획 → 데이터 모델 → API → 화면 → 배포 → 운영까지, 한 사람이 끝까지 맡는 실무형 FDE / 아키텍트</sub>
+**서비스 구축 엔지니어** — 이커머스 자동화 · AI/AX · 공공 인프라 관제<br>
+<sub>Python · FastAPI · Cloudflare · TypeScript — 기획 → 데이터 모델 → API → 화면 → 배포 → 운영까지 한 사람이 맡는 실무형 FDE / 아키텍트</sub>
 
 <br>
 
