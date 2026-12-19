@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">ONE80 — 매장마다 다른 규칙을, 정책 엔진으로</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「매장마다 다른 규칙을, 정책 엔진으로」와 고정폭 이름 ONE80. 세로 헤어라인 오른쪽에 작동 모양: 위쪽에 「매장별 규칙」 회색 막대 더미 셋이 막대 수와 길이가 서로 다르게 가로로 놓이고, 세 더미에서 내려온 선이 아래 흰 사각 하나 「정책 엔진」으로 모인다. 엔진에서 오른쪽으로 나온 선은 「시간 슬롯」 일곱 칸 한 줄로 이어지고, 칸은 같은 크기로 채운 흰 칸·윤곽만 있는 칸·어두운 칸으로 나뉘며, 그중 한 칸만 정책이 막아 주황으로 채워져 있다. 칸은 줄여 그린 모양이며 실제 예약 화면·수치가 아니다.</desc>
+
+<!-- 판 -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">매장마다 다른 규칙을,</text>
+  <text x="72" y="172">정책 엔진으로</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">ONE80</text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 라벨 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" fill="#B9B6AE">
+  <text x="600" y="72">매장별 규칙</text>
+  <text x="796" y="240" text-anchor="middle">정책 엔진</text>
+  <text x="1204" y="240" text-anchor="end">시간 슬롯</text>
+</g>
+
+<!-- 매장별 규칙: 위에 더미 셋을 가로로, 수·길이 제각각 (아래로 흘러내림) -->
+<g fill="#8A877F">
+  <rect x="600" y="92" width="96" height="6"/>
+  <rect x="600" y="102" width="60" height="6"/>
+  <rect x="736" y="92" width="70" height="6"/>
+  <rect x="736" y="102" width="118" height="6"/>
+  <rect x="736" y="112" width="52" height="6"/>
+  <rect x="736" y="122" width="88" height="6"/>
+  <rect x="900" y="92" width="120" height="6"/>
+  <rect x="900" y="102" width="44" height="6"/>
+  <rect x="900" y="112" width="80" height="6"/>
+</g>
+
+<!-- 셋이 아래로 모여 한 엔진으로 -->
+<g stroke="#7E7C76" stroke-width="2" fill="none">
+  <polyline points="630,110 630,152 780,152 780,164"/>
+  <line x1="796" y1="128" x2="796" y2="164"/>
+  <polyline points="940,122 940,152 812,152 812,164"/>
+</g>
+<rect x="780" y="164" width="32" height="32" fill="#F4F2EC"/>
+<line x1="812" y1="180" x2="876" y2="180" stroke="#F4F2EC" stroke-width="2"/>
+
+<!-- 시간 슬롯 한 줄: 확정(채움) · 홀드(윤곽) · 취소(어둠) -->
+<g fill="#F4F2EC">
+  <rect x="876" y="166" width="42" height="28"/>
+  <rect x="923" y="166" width="42" height="28"/>
+  <rect x="1158" y="166" width="42" height="28"/>
+</g>
+<g fill="none" stroke="#F4F2EC" stroke-width="2">
+  <rect x="971" y="167" width="40" height="26"/>
+  <rect x="1112" y="167" width="40" height="26"/>
+</g>
+<rect x="1017" y="166" width="42" height="28" fill="#3A3935"/>
+
+<!-- 정책이 막은 한 칸 (강조색은 여기 하나) -->
+<rect x="1064" y="166" width="42" height="28" fill="#FF5A1F"/>
+</svg>

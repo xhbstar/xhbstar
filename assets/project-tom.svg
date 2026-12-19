@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">TOM (Tree of Memory) — 찾는 걸 잊어도, 기억이 먼저 온다</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「찾는 걸 잊어도, 기억이 먼저 온다」와 고정폭 이름 TOM, 작은 글자 Tree of Memory. 세로 헤어라인 오른쪽에 작동 모양: 「질문」 막대 끝에 주황 커서 블록, 흰 선이 「기억 트리」의 뿌리 사각으로 들어간다. 뿌리에서 가지 셋이 아래로 갈라지고 가지마다 어두운 회색 잎 막대가 여러 개 매달린다. 흰 길은 두 가지를 지나 잎 두 개만 밝게 켜고, 그 잎이 오른쪽으로 빠져나와 「필요한 잎만」 아래 짧은 흰 막대 두 개로 놓인다. 막대는 기억 페이지를 줄여 그린 모양이며 실제 화면이 아니다.</desc>
+
+<!-- 판 (insureAX 카드와 같은 값) -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단: 전략 한 줄 + 이름 (insureAX 와 같은 좌표) -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">찾는 걸 잊어도,</text>
+  <text x="72" y="172">기억이 먼저 온다</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">TOM<tspan font-size="24" font-weight="400" fill="#9C9991" dx="16">Tree of Memory</tspan></text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 라벨: 머리줄이 아니라 각 물건 바로 위 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#9C9991">
+  <text x="600" y="72">질문</text>
+  <text x="738" y="72">기억 트리</text>
+  <text x="1076" y="160">필요한 잎만</text>
+</g>
+
+<!-- 질문 막대 + 커서 블록 (강조색은 여기 하나) -->
+<rect x="600" y="92" width="80" height="12" fill="#F4F2EC"/>
+<rect x="684" y="86" width="12" height="24" fill="#FF5A1F"/>
+
+<!-- 나무: 어두운 회색 (안 켜진 쪽) -->
+<g stroke="#45443F" stroke-width="2" fill="none">
+  <line x1="768" y1="128" x2="768" y2="140"/>
+  <polyline points="768,152 768,222"/>
+  <line x1="768" y1="168" x2="778" y2="168"/>
+  <line x1="768" y1="186" x2="778" y2="186"/>
+  <line x1="768" y1="204" x2="778" y2="204"/>
+  <line x1="768" y1="222" x2="778" y2="222"/>
+  <line x1="858" y1="168" x2="868" y2="168"/>
+  <line x1="858" y1="186" x2="868" y2="186"/>
+  <line x1="858" y1="204" x2="868" y2="204"/>
+  <line x1="858" y1="222" x2="868" y2="222"/>
+  <line x1="948" y1="186" x2="948" y2="204"/>
+  <line x1="948" y1="168" x2="958" y2="168"/>
+  <line x1="948" y1="204" x2="958" y2="204"/>
+</g>
+<g fill="#4A4843">
+  <rect x="762" y="140" width="12" height="12"/>
+  <rect x="778" y="164" width="50" height="8"/>
+  <rect x="778" y="182" width="36" height="8"/>
+  <rect x="778" y="200" width="58" height="8"/>
+  <rect x="778" y="218" width="42" height="8"/>
+  <rect x="868" y="164" width="56" height="8"/>
+  <rect x="868" y="182" width="44" height="8"/>
+  <rect x="868" y="200" width="62" height="8"/>
+  <rect x="868" y="218" width="38" height="8"/>
+  <rect x="958" y="164" width="48" height="8"/>
+  <rect x="958" y="200" width="40" height="8"/>
+</g>
+
+<!-- 켜진 길: 질문 → 뿌리 → 가지 둘 → 잎 둘 → 오른쪽 -->
+<g stroke="#F4F2EC" stroke-width="2" fill="none">
+  <line x1="696" y1="98" x2="738" y2="98"/>
+  <polyline points="748,108 748,128 948,128"/>
+  <line x1="858" y1="128" x2="858" y2="140"/>
+  <line x1="948" y1="128" x2="948" y2="140"/>
+  <polyline points="858,152 858,240 868,240"/>
+  <polyline points="948,152 948,186 958,186"/>
+  <line x1="1016" y1="186" x2="1076" y2="186"/>
+  <polyline points="920,240 1050,240 1050,210 1076,210"/>
+</g>
+<g fill="#F4F2EC">
+  <rect x="738" y="88" width="20" height="20"/>
+  <rect x="852" y="140" width="12" height="12"/>
+  <rect x="942" y="140" width="12" height="12"/>
+  <rect x="868" y="236" width="52" height="8"/>
+  <rect x="958" y="182" width="58" height="8"/>
+  <!-- 꺼내 놓은 잎 -->
+  <rect x="1076" y="180" width="104" height="12"/>
+  <rect x="1076" y="204" width="80" height="12"/>
+</g>
+</svg>

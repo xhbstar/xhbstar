@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
+<title id="t">현장에서 반복되던 일을, 조용히 틀리지 않는 시스템으로</title>
+<desc id="d">차콜 바탕의 히어로. 왼쪽 정렬 축에 큰 글자 두 줄 「현장에서 반복되던 일을,」(흐린 회색) 「조용히 틀리지 않는 시스템으로」(밝은 흰색), 둘째 줄 끝에 주황 커서 블록. 그 아래 고정폭 서브 「기획 → 데이터 모델 → API → 화면 → 배포 → 운영, 한 사람이 끝까지.」 맨 아래 헤어라인 위에 세 칸: 「13년 인프라 현장」 「6종 대표 시스템 운영」 「계약 고정 — 틀리면 시끄럽게 실패」(뒷부분 주황).</desc>
+
+<!-- 판: 차콜 + 가장자리 규칙선 (밝은 화면은 바탕 대비, 어두운 화면은 규칙선으로 경계) -->
+<rect width="1280" height="420" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="418" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 카피: 같은 크기·같은 굵기, 명도로 두 줄 서열 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="72" letter-spacing="-2">
+  <text x="72" y="128" fill="#7E7C76">현장에서 반복되던 일을,</text>
+  <text x="72" y="214" fill="#F4F2EC">조용히 틀리지 않는 시스템으로</text>
+</g>
+<!-- 커서 블록 (강조색) -->
+<rect x="1068" y="158" width="36" height="66" fill="#FF5A1F"/>
+
+<!-- 서브: 고정폭 한 줄 (v4.1: 22 → 28px) -->
+<text x="72" y="272" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="28" fill="#B9B6AE">기획 → 데이터 모델 → API → 화면 → 배포 → 운영, 한 사람이 끝까지.</text>
+
+<!-- 아래 단: 전체 폭 헤어라인 + 칸 경계 헤어라인 (v4.1: 글자 28px 에 맞춰 칸 경계 이동) -->
+<g stroke="#45443F" stroke-width="1">
+  <line x1="72" y1="318.5" x2="1208" y2="318.5"/>
+  <line x1="360.5" y1="318" x2="360.5" y2="384"/>
+  <line x1="710.5" y1="318" x2="710.5" y2="384"/>
+</g>
+<g font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="28">
+  <text x="72" y="364"><tspan fill="#F4F2EC" font-weight="700">13년</tspan><tspan fill="#9C9991"> 인프라 현장</tspan></text>
+  <text x="382" y="364"><tspan fill="#F4F2EC" font-weight="700">6종</tspan><tspan fill="#9C9991"> 대표 시스템 운영</tspan></text>
+  <text x="732" y="364"><tspan fill="#F4F2EC" font-weight="700">계약 고정</tspan><tspan fill="#9C9991"> — </tspan><tspan fill="#FF5A1F" font-weight="700">틀리면 시끄럽게 실패</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">09 CATALYST — 채널이 늘어도 판정은 그대로</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「채널이 늘어도 판정은 그대로」와 고정폭 이름 09 CATALYST. 세로 헤어라인 오른쪽에 작동 모양: 「ERP 마스터 DB」 회색 막대 세 겹에서 흰 선 하나가 세로로 긴 흰 막대(채널 어댑터)에 닿고, 어댑터에서 다섯 줄이 오른쪽으로 나간다. 다섯 줄은 끊긴 마디와 길이가 서로 다르지만 오른쪽 끝에는 모두 같은 흰 막대가 하나씩 놓인다. 어댑터 아래로 가지 하나가 내려가 주황 사각 「무상태 판정 엔진」에 닿는다. 막대는 줄여 그린 모양이며 실제 화면·수치가 아니다.</desc>
+
+<!-- 판 (TOM·insureAX 와 같은 값) -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">채널이 늘어도</text>
+  <text x="72" y="172">판정은 그대로</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">09 CATALYST</text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 라벨 셋 (28px, 물건 곁) -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" fill="#B9B6AE">
+  <text x="600" y="110">ERP 마스터 DB</text>
+  <text x="1208" y="70" text-anchor="end">오픈마켓 5채널</text>
+  <text x="866" y="248">무상태 판정 엔진</text>
+</g>
+
+<!-- 마스터 DB: 막대 세 겹 -->
+<g fill="#8A877F">
+  <rect x="600" y="130" width="136" height="8"/>
+  <rect x="600" y="144" width="136" height="8"/>
+  <rect x="600" y="158" width="136" height="8"/>
+</g>
+<line x1="736" y1="148" x2="800" y2="148" stroke="#F4F2EC" stroke-width="2"/>
+
+<!-- 채널 어댑터: 세로 막대 하나 -->
+<rect x="800" y="84" width="12" height="128" fill="#F4F2EC"/>
+
+<!-- 다섯 채널: 길이·마디는 제각각, 오른쪽 끝에 붙어 정렬 (insureAX 의 왼쪽 정렬과 반대 윤곽) -->
+<g stroke="#7E7C76" stroke-width="2" fill="none">
+  <line x1="812" y1="92" x2="976" y2="92"/>
+  <line x1="812" y1="121" x2="1052" y2="121"/>
+  <line x1="812" y1="150" x2="896" y2="150"/>
+  <line x1="812" y1="179" x2="1028" y2="179"/>
+  <line x1="812" y1="208" x2="932" y2="208"/>
+</g>
+<g fill="#8A877F">
+  <rect x="976" y="88" width="184" height="8"/>
+  <rect x="1052" y="117" width="54" height="8"/>
+  <rect x="1118" y="117" width="42" height="8"/>
+  <rect x="896" y="146" width="264" height="8"/>
+  <rect x="1028" y="175" width="36" height="8"/>
+  <rect x="1076" y="175" width="36" height="8"/>
+  <rect x="1124" y="175" width="36" height="8"/>
+  <rect x="932" y="204" width="96" height="8"/>
+  <rect x="1044" y="204" width="116" height="8"/>
+</g>
+
+<!-- 끝은 다섯 모두 같은 모양 -->
+<g fill="#F4F2EC">
+  <rect x="1172" y="86" width="36" height="12"/>
+  <rect x="1172" y="115" width="36" height="12"/>
+  <rect x="1172" y="144" width="36" height="12"/>
+  <rect x="1172" y="173" width="36" height="12"/>
+  <rect x="1172" y="202" width="36" height="12"/>
+</g>
+
+<!-- 아래 가지: 무상태 판정 엔진 (강조색은 여기 하나) -->
+<polyline points="806,212 806,238 828,238" stroke="#F4F2EC" stroke-width="2" fill="none"/>
+<rect x="828" y="226" width="24" height="24" fill="#FF5A1F"/>
+</svg>

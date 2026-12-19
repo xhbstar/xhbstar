@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">BIT — 서버가 침묵하면, 그것도 장애다</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「서버가 침묵하면, 그것도 장애다」와 고정폭 이름 BIT. 세로 헤어라인 오른쪽에 작동 모양: 「하트비트」 흰 선이 각진 박자 여섯 번을 규칙적으로 찍은 뒤 평평해지고, 「침묵」 구간에는 와야 할 박자 넷이 어두운 윤곽으로만 남는다. 침묵 구간이 끝나는 자리에 세로 주황 막대와 주황 글자 「경보」가 켜진다. 아래에는 「외부 워치독」 회색 선이 박자 자리마다 짧은 눈금을 찍으며 따라가다 끝에서 위로 꺾여 경보 막대에 닿는다. 선은 줄여 그린 모양이며 실제 화면·수치가 아니다.</desc>
+
+<!-- 판 -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">서버가 침묵하면,</text>
+  <text x="72" y="172">그것도 장애다</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">BIT</text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 라벨 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" fill="#B9B6AE">
+  <text x="600" y="90">하트비트</text>
+  <text x="976" y="90" text-anchor="middle">침묵</text>
+  <text x="600" y="252">외부 워치독</text>
+</g>
+
+<!-- 박자: 각진 펄스 여섯 → 평평 -->
+<path d="M600 160H616V112H630V160H660V112H674V160H704V112H718V160H748V112H762V160H792V112H806V160H836V112H850V160H1080" stroke="#F4F2EC" stroke-width="3" fill="none"/>
+
+<!-- 침묵: 와야 할 박자 자리만 어둡게 -->
+<g stroke="#4A4843" stroke-width="2" fill="none">
+  <polyline points="880,159 880,113 894,113 894,159"/>
+  <polyline points="924,159 924,113 938,113 938,159"/>
+  <polyline points="968,159 968,113 982,113 982,159"/>
+  <polyline points="1012,159 1012,113 1026,113 1026,159"/>
+</g>
+
+<!-- 외부 워치독: 박자 자리마다 눈금, 끝에서 경보로 -->
+<g stroke="#7E7C76" stroke-width="2" fill="none">
+  <polyline points="600,214 1088,214 1088,178"/>
+  <line x1="623" y1="214" x2="623" y2="202"/>
+  <line x1="667" y1="214" x2="667" y2="202"/>
+  <line x1="711" y1="214" x2="711" y2="202"/>
+  <line x1="755" y1="214" x2="755" y2="202"/>
+  <line x1="799" y1="214" x2="799" y2="202"/>
+  <line x1="843" y1="214" x2="843" y2="202"/>
+  <line x1="887" y1="214" x2="887" y2="202"/>
+  <line x1="931" y1="214" x2="931" y2="202"/>
+  <line x1="975" y1="214" x2="975" y2="202"/>
+  <line x1="1019" y1="214" x2="1019" y2="202"/>
+</g>
+
+<!-- 경보: 침묵이 끝나는 자리 (강조색은 여기 하나) -->
+<rect x="1080" y="96" width="16" height="82" fill="#FF5A1F"/>
+<text x="1114" y="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">경보</text>
+</svg>

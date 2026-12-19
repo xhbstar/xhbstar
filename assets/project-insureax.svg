@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">insureAX — 근거를 댈 수 없으면 답하지 않는다</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「근거를 댈 수 없으면 답하지 않는다」와 고정폭 이름 insureAX. 세로 헤어라인 오른쪽에 작동 흐름: 조항 줄(회색 막대 넷) 가운데 셋에서 선이 나와 인용 핀(흰 사각)에 꽂히고, 핀 오른쪽에 답변 줄(흰 막대)이 붙는다. 넷째 답변은 이어진 조항이 없어 주황 선이 중간에서 막히고, 핀은 빈 주황 사각, 답변 자리에는 주황 글자 「차단」만 있다. 막대는 글줄을 줄여 그린 모양이며 실제 약관·화면이 아니다.</desc>
+
+<!-- 판 -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단: 전략 한 줄 + 이름 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">근거를 댈 수 없으면</text>
+  <text x="72" y="172">답하지 않는다</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">insureAX</text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 흐름 머리줄 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" fill="#B9B6AE">
+  <text x="600" y="68">조항</text>
+  <text x="880" y="68" text-anchor="middle">인용 핀</text>
+  <text x="960" y="68">답변</text>
+</g>
+<line x1="600" y1="86.5" x2="1208" y2="86.5" stroke="#45443F" stroke-width="1"/>
+
+<!-- 조항 줄: 인용된 셋은 밝게, 안 쓰인 하나는 어둡게 -->
+<g fill="#8A877F">
+  <rect x="600" y="114" width="190" height="12"/>
+  <rect x="600" y="146" width="140" height="12"/>
+  <rect x="600" y="178" width="170" height="12"/>
+</g>
+<rect x="600" y="210" width="110" height="12" fill="#3A3935"/>
+
+<!-- 인용 선: 조항 끝 → 핀 -->
+<g stroke="#F4F2EC" stroke-width="2" fill="none">
+  <line x1="790" y1="120" x2="893" y2="120"/>
+  <line x1="770" y1="184" x2="893" y2="152"/>
+  <line x1="740" y1="152" x2="893" y2="184"/>
+</g>
+
+<!-- 인용 핀 -->
+<g fill="#F4F2EC">
+  <rect x="893" y="113" width="14" height="14"/>
+  <rect x="893" y="145" width="14" height="14"/>
+  <rect x="893" y="177" width="14" height="14"/>
+</g>
+
+<!-- 답변 줄 -->
+<g fill="#F4F2EC">
+  <rect x="960" y="114" width="232" height="12"/>
+  <rect x="960" y="146" width="168" height="12"/>
+  <rect x="960" y="178" width="204" height="12"/>
+</g>
+
+<!-- 차단: 근거 없는 넷째 답변 -->
+<line x1="842" y1="240" x2="893" y2="240" stroke="#FF5A1F" stroke-width="2"/>
+<rect x="834" y="226" width="8" height="28" fill="#FF5A1F"/>
+<rect x="894.25" y="233.25" width="11.5" height="13.5" fill="none" stroke="#FF5A1F" stroke-width="2.5"/>
+<text x="960" y="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">차단</text>
+</svg>
