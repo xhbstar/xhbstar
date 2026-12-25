@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
 <title id="t">멀티채널 온라인 MD 운영 — 기준표로 지키고, 현장에서 끝낸다</title>
-<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「기준표로 지키고, 현장에서 끝낸다」와 고정폭 이름 MULTICHANNEL MD. 세로 헤어라인 오른쪽에 작동 모양: 다섯 채널을 세운 기둥 다섯이 맨 아래 흰 가로선 「기준표」 위에 나란히 서 있다. 기둥은 아래에서부터 높이가 같은 원가 막대, 채널마다 높이가 다른 수수료 막대와 배송비 막대 순으로 쌓여 있다. 둘째 기둥 위에는 흰 사각 배지, 넷째 기둥 위에는 흰 막대 딜 표가 떠 있고, 셋째 기둥만 기준표 선 아래로 주황 막대가 내려가 「역마진 차단」으로 막혀 있다. 막대는 비용 구조를 줄여 그린 모양이며 실제 가격·화면·수치가 아니다.</desc>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「기준표로 지키고, 현장에서 끝낸다」와 고정폭 이름 MULTICHANNEL MD. 세로 헤어라인 오른쪽에 작동 모양: 다섯 채널을 세운 기둥 다섯이 맨 아래 흰 가로선 「기준표」 위에 나란히 서 있다. 기둥은 아래에서부터 높이가 같은 원가 막대, 채널마다 높이가 다른 수수료 막대와 배송비 막대 순으로 쌓여 있다. 둘째 기둥 위에는 흰 사각 배지, 넷째 기둥 위에는 흰 막대 딜 표가 떠 있고, 셋째 기둥만 기준표 선 아래로 주황 막대가 내려가 그 아래 가운데에 「역마진 차단」이라고 적혀 있다. 기준표 선 왼쪽 아래에는 「기준표」, 오른쪽 아래에는 「사방넷 · 플레이오토 API」가 작게 놓인다. 막대는 비용 구조를 줄여 그린 모양이며 실제 가격·화면·수치가 아니다.</desc>
 
 <!-- 판 -->
 <rect width="1280" height="300" fill="#141414"/>
@@ -24,37 +24,40 @@
 
 <!-- 다섯 채널 기둥: 원가(모두 같은 높이) → 수수료 → 배송비(채널마다 다름) -->
 <g fill="#8A877F">
-  <rect x="600" y="172" width="88" height="32"/>
-  <rect x="730" y="172" width="88" height="32"/>
-  <rect x="860" y="172" width="88" height="32"/>
-  <rect x="990" y="172" width="88" height="32"/>
-  <rect x="1120" y="172" width="88" height="32"/>
+  <rect x="600" y="156" width="88" height="32"/>
+  <rect x="730" y="156" width="88" height="32"/>
+  <rect x="860" y="156" width="88" height="32"/>
+  <rect x="990" y="156" width="88" height="32"/>
+  <rect x="1120" y="156" width="88" height="32"/>
 </g>
 <g fill="#7E7C76">
-  <rect x="600" y="157" width="88" height="12"/>
-  <rect x="730" y="147" width="88" height="22"/>
-  <rect x="860" y="159" width="88" height="10"/>
-  <rect x="990" y="151" width="88" height="18"/>
-  <rect x="1120" y="155" width="88" height="14"/>
+  <rect x="600" y="141" width="88" height="12"/>
+  <rect x="730" y="131" width="88" height="22"/>
+  <rect x="860" y="143" width="88" height="10"/>
+  <rect x="990" y="135" width="88" height="18"/>
+  <rect x="1120" y="139" width="88" height="14"/>
 </g>
 <g fill="#4A4843">
-  <rect x="600" y="146" width="88" height="8"/>
-  <rect x="730" y="134" width="88" height="10"/>
-  <rect x="860" y="148" width="88" height="8"/>
-  <rect x="990" y="136" width="88" height="12"/>
-  <rect x="1120" y="144" width="88" height="8"/>
+  <rect x="600" y="130" width="88" height="8"/>
+  <rect x="730" y="118" width="88" height="10"/>
+  <rect x="860" y="132" width="88" height="8"/>
+  <rect x="990" y="120" width="88" height="12"/>
+  <rect x="1120" y="128" width="88" height="8"/>
 </g>
 
 <!-- 딜 · 배지: 둘째 기둥 위 사각 배지, 넷째 기둥 위 막대 딜 -->
-<rect x="762" y="104" width="24" height="24" fill="#F4F2EC"/>
-<rect x="1006" y="112" width="56" height="16" fill="#F4F2EC"/>
+<rect x="762" y="88" width="24" height="24" fill="#F4F2EC"/>
+<rect x="1006" y="96" width="56" height="16" fill="#F4F2EC"/>
 
 <!-- 기준표 선 -->
-<line x1="600" y1="204" x2="1208" y2="204" stroke="#F4F2EC" stroke-width="2"/>
+<line x1="600" y1="188" x2="1208" y2="188" stroke="#F4F2EC" stroke-width="2"/>
 
-<!-- 아래 단: 기준표 라벨 · 역마진 차단 · API -->
-<text x="600" y="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">기준표</text>
-<text x="852" y="240" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">역마진 차단</text>
-<rect x="860" y="210" width="88" height="24" fill="#FF5A1F"/>
-<text x="1208" y="240" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#9C9991">사방넷 · 플레이오토 API</text>
+<!-- 기준표 선 아래: 셋째 기둥 축에 맞춘 주황 막대와 「역마진 차단」 -->
+<rect x="860" y="196" width="88" height="20" fill="#FF5A1F"/>
+<text x="904" y="248" text-anchor="middle" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">역마진 차단</text>
+
+<!-- 아래 라벨: 기준표 · 사방넷·플레이오토 API -->
+<text x="600" y="248" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">기준표</text>
+<text x="1208" y="248" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#9C9991">사방넷 ·</text>
+<text x="1208" y="276" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#9C9991">플레이오토 API</text>
 </svg>

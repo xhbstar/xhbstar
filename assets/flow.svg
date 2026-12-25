@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="t d">
+<title id="t">한 흐름 — 커머스·현장 실무에서 병목·규칙을 발견해 데이터·AX 개발로 만들고, 다시 실무에 투입한다</title>
+<desc id="d">차콜 바탕의 가로 띠. 왼쪽 「Track A」 「커머스·현장 실무」 아래 「상품등록 · 가격 · 딜 · 발주 · CS」, 가운데 흰 틀 안에 「병목·규칙 발견」 아래 「원가표 · 채널 계약 · 장애 패턴」, 오른쪽 「Track B」 「데이터·AX 개발」 아래 「어댑터 · 관제 · 근거 검증」이 흰 화살표로 왼쪽에서 오른쪽으로 이어진다. 맨 아래로는 주황 화살표가 오른쪽 끝에서 왼쪽으로 돌아 왼쪽 단 아래로 올라가고, 그 가운데에 「다시 실무에 투입」이라 적혀 있다.</desc>
+
+<!-- 판 -->
+<rect width="1280" height="280" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="278" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- Track A -->
+<text x="72" y="64" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#9C9991">Track A</text>
+<text x="72" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="42" font-weight="700" fill="#F4F2EC">커머스·현장 실무</text>
+<text x="72" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#B9B6AE">상품등록 · 가격 · 딜 · 발주 · CS</text>
+
+<!-- 화살표 1 -->
+<line x1="406" y1="112" x2="432" y2="112" stroke="#F4F2EC" stroke-width="2"/>
+<polygon points="432,102 450,112 432,122" fill="#F4F2EC"/>
+
+<!-- 병목·규칙 발견 -->
+<rect x="452" y="62" width="356" height="140" fill="none" stroke="#F4F2EC" stroke-width="2"/>
+<text x="476" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="42" font-weight="700" fill="#F4F2EC">병목·규칙 발견</text>
+<text x="476" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#B9B6AE">원가표 · 채널 계약 · 장애 패턴</text>
+
+<!-- 화살표 2 -->
+<line x1="816" y1="112" x2="852" y2="112" stroke="#F4F2EC" stroke-width="2"/>
+<polygon points="852,102 870,112 852,122" fill="#F4F2EC"/>
+
+<!-- Track B -->
+<text x="886" y="64" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#9C9991">Track B</text>
+<text x="886" y="126" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="42" font-weight="700" fill="#F4F2EC">데이터·AX 개발</text>
+<text x="886" y="178" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#B9B6AE">어댑터 · 관제 · 근거 검증</text>
+
+<!-- 되돌림: Track B → 다시 실무에 투입 → Track A (강조색은 여기 하나) -->
+<polyline points="1208,196 1208,240 760,240" stroke="#FF5A1F" stroke-width="2" fill="none"/>
+<polyline points="520,240 72,240 72,214" stroke="#FF5A1F" stroke-width="2" fill="none"/>
+<polygon points="64,214 80,214 72,196" fill="#FF5A1F"/>
+<text x="640" y="252" text-anchor="middle" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">다시 실무에 투입</text>
+</svg>
