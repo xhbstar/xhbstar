@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">멀티채널 온라인 MD 운영 — 기준표로 지키고, 현장에서 끝낸다</title>
+<desc id="d">차콜 바탕의 프로젝트 카드. 왼쪽 단에 큰 글자 「기준표로 지키고, 현장에서 끝낸다」와 고정폭 이름 MULTICHANNEL MD. 세로 헤어라인 오른쪽에 작동 모양: 다섯 채널을 세운 기둥 다섯이 맨 아래 흰 가로선 「기준표」 위에 나란히 서 있다. 기둥은 아래에서부터 높이가 같은 원가 막대, 채널마다 높이가 다른 수수료 막대와 배송비 막대 순으로 쌓여 있다. 둘째 기둥 위에는 흰 사각 배지, 넷째 기둥 위에는 흰 막대 딜 표가 떠 있고, 셋째 기둥만 기준표 선 아래로 주황 막대가 내려가 「역마진 차단」으로 막혀 있다. 막대는 비용 구조를 줄여 그린 모양이며 실제 가격·화면·수치가 아니다.</desc>
+
+<!-- 판 -->
+<rect width="1280" height="300" fill="#141414"/>
+<rect x="1" y="1" width="1278" height="298" fill="none" stroke="#45443F" stroke-width="2"/>
+
+<!-- 왼쪽 단: 전략 한 줄 + 이름 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="48" letter-spacing="-1.5" fill="#F4F2EC">
+  <text x="72" y="112">기준표로 지키고,</text>
+  <text x="72" y="172">현장에서 끝낸다</text>
+</g>
+<text x="72" y="248" font-family="Consolas,'D2Coding','SF Mono',monospace" font-size="26" font-weight="700" fill="#F4F2EC">MULTICHANNEL MD</text>
+
+<!-- 단 경계 -->
+<line x1="560.5" y1="40" x2="560.5" y2="260" stroke="#45443F" stroke-width="1"/>
+
+<!-- 머리 라벨 -->
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" fill="#B9B6AE">
+  <text x="600" y="64">5개 채널 · 원가 · 수수료 · 배송비</text>
+  <text x="1208" y="64" text-anchor="end">딜 · 배지</text>
+</g>
+
+<!-- 다섯 채널 기둥: 원가(모두 같은 높이) → 수수료 → 배송비(채널마다 다름) -->
+<g fill="#8A877F">
+  <rect x="600" y="172" width="88" height="32"/>
+  <rect x="730" y="172" width="88" height="32"/>
+  <rect x="860" y="172" width="88" height="32"/>
+  <rect x="990" y="172" width="88" height="32"/>
+  <rect x="1120" y="172" width="88" height="32"/>
+</g>
+<g fill="#7E7C76">
+  <rect x="600" y="157" width="88" height="12"/>
+  <rect x="730" y="147" width="88" height="22"/>
+  <rect x="860" y="159" width="88" height="10"/>
+  <rect x="990" y="151" width="88" height="18"/>
+  <rect x="1120" y="155" width="88" height="14"/>
+</g>
+<g fill="#4A4843">
+  <rect x="600" y="146" width="88" height="8"/>
+  <rect x="730" y="134" width="88" height="10"/>
+  <rect x="860" y="148" width="88" height="8"/>
+  <rect x="990" y="136" width="88" height="12"/>
+  <rect x="1120" y="144" width="88" height="8"/>
+</g>
+
+<!-- 딜 · 배지: 둘째 기둥 위 사각 배지, 넷째 기둥 위 막대 딜 -->
+<rect x="762" y="104" width="24" height="24" fill="#F4F2EC"/>
+<rect x="1006" y="112" width="56" height="16" fill="#F4F2EC"/>
+
+<!-- 기준표 선 -->
+<line x1="600" y1="204" x2="1208" y2="204" stroke="#F4F2EC" stroke-width="2"/>
+
+<!-- 아래 단: 기준표 라벨 · 역마진 차단 · API -->
+<text x="600" y="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#F4F2EC">기준표</text>
+<text x="852" y="240" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="28" font-weight="700" fill="#FF5A1F">역마진 차단</text>
+<rect x="860" y="210" width="88" height="24" fill="#FF5A1F"/>
+<text x="1208" y="240" text-anchor="end" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-size="24" fill="#9C9991">사방넷 · 플레이오토 API</text>
+</svg>
